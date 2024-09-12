@@ -44,6 +44,13 @@ This is used to initiate the fixtures used to access the various method
 
     await page.locator('#terms').click();
     await expect(page.locator('#terms')).toBeChecked();
+
     //there is not method to check that button is unchecked so we use ischecked 
+    wait page.locator('#terms').uncheck();
     expect(await page.locator('#terms').isChecked()).toBeFalsy();
     await page.pause();
+
+    //validate the attribute and its value
+    const blinkLink = page.locator("a[href*='documents']");
+    await expect(blinkLink).toHaveAttribute('class','blinkingText');
+    //await page.pause();
