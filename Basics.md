@@ -55,9 +55,3 @@ This is used to initiate the fixtures used to access the various method
     await expect(blinkLink).toHaveAttribute('class','blinkingText');
     //await page.pause();
 
-### Synchornization
-   //Await mechanism
-   await page.waitForLoadState('networkidle'); // it will wait till all API's are loaded
-   await page.locator('.card-body b').first().waitFor(); //dont give list of webElemnts in this 
-   const titles = await page.locator('.card-body b').allTextContents();
-   console.log(titles);
