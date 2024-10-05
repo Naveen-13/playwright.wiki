@@ -55,3 +55,20 @@ This is used to initiate the fixtures used to access the various method
     await expect(blinkLink).toHaveAttribute('class','blinkingText');
     //await page.pause();
 
+### Handling the Child Window
+    test("Handling the new Page", async ({browser})=>{
+    const context = await browser.newContext();
+   const page = await context.newPage();
+   await page.goto("https://rahulshettyacademy.com/loginpagePractise/");
+   const [newPage] = await Promise.all(
+    [
+        context.waitForEvent('page'),
+        page.locator("[href*='documents-request']").click()
+    ]
+   )
+   const text = await newPage.locator(".red").textContent()
+   console.log(text);
+   const email= text.split("@")[1].split(" ")[0];
+   console.log(email)
+   //now enter the above mail to first page
+    })
