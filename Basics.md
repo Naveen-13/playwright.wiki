@@ -12,12 +12,12 @@ This is used to initiate the fixtures used to access the various method
 
 ## Different Useful Methods in Playwright
 
-.title() //used to get the title name
-.fill()  //used to fill the input text
-.locator("") //to enter the locator, we can use both CSS and Xpath
-.click() //to perform the click
-.textContent()  //to get the text of an element
-.toContainText('Incorrect')  //to check whether the element contains the desired text or not
+    .title() //used to get the title name
+    .fill()  //used to fill the input text
+    .locator("") //to enter the locator, we can use both CSS and Xpath
+    .click() //to perform the click
+    .textContent()  //to get the text of an element
+    .toContainText('Incorrect')  //to check whether the element contains the desired text or not
     await expect(page.locator("[style*='block']")).toContainText('Incorrect')
 
 ### Handling the array:
