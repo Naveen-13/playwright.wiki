@@ -72,3 +72,8 @@ This is used to initiate the fixtures used to access the various method
     console.log(email)
     //now enter the above mail to first page
     })
+
+### Playwright in-build CSS Selector
+    await page.locator("text=Checkout").click();
+    //below is based on filtering of tag
+    const bool = await page.locator("h3:has-text('ADIDAS ORIGINAL')").isVisible();
