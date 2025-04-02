@@ -6,6 +6,6 @@ Now run the test case
 
 npx playwright test --grep @web --reporter=line,allure-playwright
 
-allure generate ./allure-results --clean
+npx allure generate ./allure-results --clean
 
-allure open ./allure-report
+npx allure open ./allure-report
